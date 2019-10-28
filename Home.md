@@ -20,5 +20,4 @@ Here you have some of my favorite stuff.
 | Food | Arepas |
 | Color | Purple and blue |
 | Place | My bed |
-|-------| ------|
-
+|| |
