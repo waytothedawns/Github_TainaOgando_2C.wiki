@@ -4,7 +4,7 @@
 
 I'm a last year student in CEV Barcelona pursuing a degree in 3D animation and computer graphics. I enjoy doing 3D art, check my [ArtStation!](https://www.artstation.com/tainaogandoart)
 
-Lemme show you my favorite Sanrio character, Gudetama!
+Lemme show you my favorite Sanrio character, **Gudetama**!
 
 ![](https://sanrio-production-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMTcvMDUvMjIvMTYvNDYvMDQvNzAzL0dVXzEyMDB4MTIwMF9CT0RZX0MuanBnIl0sWyJwIiwib3B0aW0iXV0/GU_1200x1200_BODY_C.jpg?sha=0ea366908237bd80)
 
